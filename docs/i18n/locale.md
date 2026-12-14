@@ -13,6 +13,7 @@ Pick a language for the project README. The same list is in the sidebar under Lo
 - [English]({{ site.baseurl }}/)
 - [Chinese]({{ site.baseurl }}{% link i18n/zh-CN/README.md %})
 - [Hindi]({{ site.baseurl }}{% link i18n/hi/README.md %})
+- [Indonesian]({{ site.baseurl }}{% link i18n/id/README.md %})
 - [Korean]({{ site.baseurl }}{% link i18n/ko/README.md %})
 - [Punjabi]({{ site.baseurl }}{% link i18n/pu/README.md %})
 - [Portuguese (Brasil)]({{ site.baseurl }}{% link i18n/pt-BR/README.md %})
